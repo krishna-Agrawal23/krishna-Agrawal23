@@ -18,20 +18,25 @@
 ```typescript
 const krishna = {
   name: "Krishna Agrawal",
-  role: "FrontEnd Engineer",
+  role: "Java Fullstack Developer",
   experience: `Designing and developing production-ready web applications`,
 },
   skills: {
-    frontend: ["JavaScript", "React", "TypeScript", "Tailwind CSS"],
-    backend: ["Node.js", "Python"],
-    database: ["MongoDB"],
+    frontend: ["HTML5","CSS3","Java","JavaScript","ReactJS","BootStrap"],
+    backend: ["Java","Servlets","JSP","SpringFramework","SpringBoot","Node.js" ],
+    database: ["MongoDB","PL/SQL (Oracle)", "MYSQL"],
+    designing: ["UI Designing" ,"Figma Designer","Framer Designing"],
   },
 
   Tools: {
     "Adobe Illustrator",
     "Adobe PhotoShop",
     "Figma",
-    "Lunacy"
+    "Idea Intellij",
+    "Eclipse",
+    "Github",
+    "VS code"
+    "SQL PLUS"
   },
 
   currentlyWorkingOn: [
@@ -48,13 +53,13 @@ const krishna = {
 
 <div align="center">
 
-**Frontend** • `React` `JavaScript` `TypeScript` `Tailwind CSS`
+**Frontend** • `HTML5`,`CSS3`,`Java`,`JavaScript`,`ReactJS`,`BootStrap`
 
-**Backend** • `Node.js`  `Python` 
+**Backend** • `Java`,`Servlets`,`JSP`,`SpringFramework`,`SpringBoot`,`Node.js`
 
-**Database** • `MongoDB` 
+**Database** • `MongoDB`,`PL/SQL (Oracle)` ,`MYSQL`
 
-**Cloud** • `Vercel`  `Firebase`
+**Designing** • `UI Designing` ,`Figma Designer`,`Framer Designing`
 
 </div>
 
@@ -68,7 +73,6 @@ const krishna = {
 | 🏘️ **Society-WalFare-Management** | Society administration platform with maintenance tracking, resident management, and complaint handling | `React.js` • `Node.js` • `MongoDB` • `Razorpay` |[Live](https://society-walfare-managment.vercel.app) • [Source](https://github.com/krishna-Agrawal23/Society-Walfare-Managment) |
 | 🏏 **CricShopify** | Cricket merchandise e-commerce platform with product catalog, shopping cart, and order management | `React.js` • `Node.js` • `MongoDB`  |  [Source](https://github.com/krishna-Agrawal23/CricShopify) |
 | 🍱 **LunchLy** | Food ordering and restaurant management platform with menu browsing, cart functionality, and order management |  `Node.js` • `MongoDB` •  `Javascript`| [Source](https://github.com/krishna-Agraawal23/Lunchly) |
-| 🔍 **GitHub Profile Finder** | GitHub profile search application with real-time user lookup, repository insights, and developer statistics | `React.js` • `GitHub API` • `JavaScript` • `CSS`| [Source](https://github.com/krishna-Agrawal23/Github-ProfileFinder) |
 | 🛡️ **Detector** | Security-focused file analysis tool for detecting suspicious or potentially malicious files through automated scanning | `Python` • `File Analysis` • `Security Detection`| [Source](https://github.com/krishna-Agrawal23/Detector) | 
 
 ---
